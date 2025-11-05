@@ -4,11 +4,8 @@
 #include "figure_array.h"
 
 void printMenu();
-
 void addFigureMenu(FigureArray& figures);
-
 void removeFigureMenu(FigureArray& figures);
-
 
 
 #endif
